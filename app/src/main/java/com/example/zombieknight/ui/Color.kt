@@ -1,4 +1,4 @@
-package com.example.zombieknight.ui.theme
+package com.example.zombieknight.ui
 
 import androidx.compose.ui.graphics.Color
 

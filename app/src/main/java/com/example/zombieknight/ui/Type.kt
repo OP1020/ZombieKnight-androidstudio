@@ -1,4 +1,4 @@
-package com.example.zombieknight.ui.theme
+package com.example.zombieknight.ui
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

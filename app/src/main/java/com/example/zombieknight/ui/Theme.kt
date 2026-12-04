@@ -1,6 +1,5 @@
-package com.example.zombieknight.ui.theme
+package com.example.zombieknight.ui
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

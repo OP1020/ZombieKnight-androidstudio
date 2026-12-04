@@ -61,4 +61,3 @@ object Assets {
         (0..<count).map { image("$folder/Tile_$it") }
 
 }
-

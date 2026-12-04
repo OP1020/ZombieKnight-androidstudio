@@ -30,7 +30,6 @@ class Ruby(
         if (pos.x < 0) pos.x = WINDOW_WIDTH
         else if (pos.x > WINDOW_WIDTH) pos.x = 0f
         setBottomLeft(pos)
-
     }
 
     fun checkCollisions() {
@@ -43,20 +42,21 @@ class Ruby(
             }
         }
 
-
         for (p in portals) {
             if (rect.intersects(p.rect)) {
                 portalSound.play()
                 pos.x = if (pos.x > WINDOW_WIDTH / 2) 86f else WINDOW_WIDTH - 150
                 pos.y = if (pos.y > WINDOW_HEIGHT / 2) 64f else WINDOW_HEIGHT - 132
+                setBottomLeft(pos)
+                break
             }
         }
     }
 
+
     companion object {
-        val VERTICAL_ACCELERATION = Vec2(0f, 3f) /// gravity
+        val VERTICAL_ACCELERATION = Vec2(0f, 3f) // gravity
         val HORIZONTAL_VELOCITY = Vec2(5f, 0f)
-
     }
-}
 
+}
